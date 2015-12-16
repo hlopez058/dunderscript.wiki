@@ -14,3 +14,5 @@
 - Using Jurassic to execute javascript functions and read json data attributes.
 - Added intellisense for rich text box 
 
+Object Library:
+https://crobi.github.io/dnd5e-quickref/preview/quickref.html
